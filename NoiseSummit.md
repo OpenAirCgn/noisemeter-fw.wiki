@@ -19,6 +19,15 @@
 - Dirk B -> Koeln Verteiler, Presse, StdBib
 - Devhouse
 
+## Todos
+- Potentieller Teilnehmerzahl abschätzen (max 40, realistisch 10)
+- Essen, Trinken organisieren
+- "spreaden", see above
+- Zugang zum Zula klären, wie, wo, wann, wie lange, Schlüsselübergabe, etc.
+- Alternative zur Abkürzung "Zula" etablieren
+- Todos zuweisen, terminieren
+- Boards löten (PEK)
+
 ## Vorträge
 
 This will be a Barcamp style event. Meaning schedule of talks and presentations (if any) will be self organizing. If your are interested in a talk, discussion, round table, etc. feel free to make suggestions below:
