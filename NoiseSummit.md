@@ -1,49 +1,48 @@
 # Plans for the Noise Summit 2020 OpenNoise Barcamp Extravaganza!
 
-## Date
+## Date & Location
 
-31.1.2020 starting in the early afternoon, venue will be available until 21:00, but core times remain TBD, roughly noon to 18:00
+31.1.2020 starting in the early afternoon, venue will be available until 21:00
 
-## Location
+Core times: noon to 18:00
+
 
 [Zukunftslabor der Stadt Koeln](https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/27006/index.html) aka Zula
 
-## Teilnehmer
-(anzusprechen)
-- HB aus Stuttgart, ethoma.de, luftdaten.info
-- Ghent einladen?
-- JK Hack.Institute (spreaden)
-- Kalk.Space
-- OKN Mafia, Slack, Meetup, Twitter -> WEB
-- School of AI, C4, Dingfabrik...
-- Dirk B -> Koeln Verteiler, Presse, StdBib
-- Devhouse
+Bürgeramt Innenstadt
 
-## Todos
-- Potentieller Teilnehmerzahl abschätzen (max 40, realistisch 10)
-- Essen, Trinken organisieren
-- "spreaden", see above
-- Zugang zum Zula klären, wie, wo, wann, wie lange, Schlüsselübergabe, etc.
-- Alternative zur Abkürzung "Zula" etablieren
-- Todos zuweisen, terminieren
-- Boards löten (PEK)
+Ludwigstraße 8
 
-## Vorträge
+50667 Köln - Altstadt/Nord
+
+
+## Agenda
+This is a barcamp style event, all times are liable to change, all participants can an should help to set the agenda. There will be a planing and introduction round where the events of the afternoon are discussed.
+
+- 12:00 doors open
+- 12:30 Short Introduction by the Organisors
+- 12:45 Introduction of the participants and collecting talks, workshops ... Barcamp planning
+- ...
+- 13:15 Lecture : Special Guest: Stuttgart's Experience Measuring Noise
+- ~13:30 : Start of participant's talks and workshops
+- ...
+- 18:00 Finish
+
+## Suggested Talks and Workshops
 
 This will be a Barcamp style event. Meaning schedule of talks and presentations (if any) will be self organizing. If your are interested in a talk, discussion, round table, etc. feel free to make suggestions below:
 
 ### Toolchain Hands-On 
-
 (Press Every Key)
 
 OpenNoise-Hardware und Software sind Open Source. Zur Programmierung des Boards wird lediglich das OpenNoise-Board, ein Rechner, ein Mikro-USB-Kabel und etwas quelloffene Software benötigt. Wir setzen gemeinsam eure Rechner auf, sodass ihr mit der Programmierung des Boards loslegen könnt.
 
 Bitte mitbringen / vorher herunterladen, falls nicht vorhanden:
-Mikro-USB-Kabel
-GNU make: https://www.gnu.org/software/make/
-gcc-arm-none-eabi toolchain: https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads
-dfu-util: http://dfu-util.sourceforge.net
-Nicht notwendig, aber nice to have: STM32CubeMX
+-Mikro-USB-Kabel
+-GNU make: https://www.gnu.org/software/make/
+-gcc-arm-none-eabi toolchain: https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads
+-dfu-util: http://dfu-util.sourceforge.net
+-Nicht notwendig, aber nice to have: STM32CubeMX
 
 
 ### OpenNoise Hardware
