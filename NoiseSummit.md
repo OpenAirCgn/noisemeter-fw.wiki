@@ -9,12 +9,15 @@ Core times: noon to 18:00
 
 [Zukunftslabor der Stadt Koeln](https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/27006/index.html) aka Zula
 
+```
 Bürgeramt Innenstadt
 Ludwigstraße 8
 50667 Köln - Altstadt/Nord
-
+```
 
 ## Agenda
+Event language is German or English, depending on the preferences of the participants.
+
 This is a barcamp style event, all times are liable to change, all participants can an should help to set the agenda. There will be a planing and introduction round where the events of the afternoon are discussed.
 
 - 12:00 doors open
