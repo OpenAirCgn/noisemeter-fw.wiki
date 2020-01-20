@@ -10,9 +10,7 @@ Core times: noon to 18:00
 [Zukunftslabor der Stadt Koeln](https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/27006/index.html) aka Zula
 
 Bürgeramt Innenstadt
-
 Ludwigstraße 8
-
 50667 Köln - Altstadt/Nord
 
 
