@@ -2,7 +2,7 @@
 
 ## Date & Location
 
-31.1.2020 starting in the early afternoon, venue will be available until 21:00
+31.1.2020 starting at noon (12:00)
 
 Core times: noon to 18:00
 
