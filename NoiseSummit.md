@@ -24,8 +24,8 @@ This is a barcamp style event, all times are liable to change, all participants 
 - 12:30 Short Introduction by the Organisors
 - 12:45 Introduction of the participants and collecting talks, workshops ... Barcamp planning
 - ...
-- 13:15 Lecture : Special Guest: Stuttgart's Experience Measuring Noise 'Erfahrungen aus Stuttgart bei der Entwicklung eines Lärmsensors'
-- ~13:30 : Start of participant's talks and workshops
+- 13:15 Lecture: Special Guest: Stuttgart's Experience Measuring Noise 'Erfahrungen aus Stuttgart bei der Entwicklung eines Lärmsensors'
+- ~13:30: Start of participant's talks and workshops
 - ...
 - 18:00 Finish
 
