@@ -39,11 +39,12 @@ This will be a Barcamp style event. Meaning schedule of talks and presentations 
 OpenNoise-Hardware und Software sind Open Source. Zur Programmierung des Boards wird lediglich das OpenNoise-Board, ein Rechner, ein Mikro-USB-Kabel und etwas quelloffene Software benötigt. Wir setzen gemeinsam eure Rechner auf, sodass ihr mit der Programmierung des Boards loslegen könnt.
 
 Bitte mitbringen / vorher herunterladen, falls nicht vorhanden:
--Mikro-USB-Kabel
--GNU make: https://www.gnu.org/software/make/
--gcc-arm-none-eabi toolchain: https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads
--dfu-util: http://dfu-util.sourceforge.net
--Nicht notwendig, aber nice to have: STM32CubeMX
+
+- Mikro-USB-Kabel
+- GNU make: https://www.gnu.org/software/make/
+- gcc-arm-none-eabi toolchain: https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads
+- dfu-util: http://dfu-util.sourceforge.net
+- Nicht notwendig, aber nice to have: STM32CubeMX
 
 
 ### OpenNoise Hardware
