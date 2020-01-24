@@ -62,4 +62,8 @@ Die Firmware des OpenNoise-Boards macht aus einem Microcontroller und einem Mikr
 
 “Lautstärke” klingt einfach, aber hinter Lautstärkemessung stecken einige knifflige Konzepte und Mechanismen. dB? dBSPL? dBA? dBC? RMS? FIR? IIR? Biquad? Sagt dir nichts? Kein Problem! Wir geben einen Einstieg in die Welt der Lautstärkemessung und der dazu passenden digitalen Signalverarbeitung.
 
+### Ausblick Audiomessung
+(Oklab/CodeForCologne)
+Kontinuierliche Audiomessungen bieten eine Vielzahl an Möglichkeiten Daten aus unserer Umgebung zu erfassen. Wir geben einen kleinen Einblick, was aktuell alles gemessen wird und was damit gemacht werden kann. 
+
 
